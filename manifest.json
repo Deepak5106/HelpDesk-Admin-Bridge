@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "HelpDesk Admin Bridge",
+  "version": "1.0",
+  "description": "Extracts emails from Zendesk/Zoho tickets and comments, adding a quick-link button to open your internal admin dashboard.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
